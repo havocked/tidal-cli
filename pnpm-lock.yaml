@@ -15,10 +15,10 @@ importers:
         specifier: 1.4.0
         version: 1.4.0
       '@tidal-music/common':
-        specifier: 0.2.0
-        version: 0.2.0
+        specifier: 0.2.1
+        version: 0.2.1
       '@tidal-music/true-time':
-        specifier: ^0.3.0
+        specifier: 0.3.0
         version: 0.3.0
       commander:
         specifier: 14.0.3
@@ -48,8 +48,8 @@ packages:
   '@tidal-music/auth@1.4.0':
     resolution: {integrity: sha512-b/8n6aHYoMuzGbNTT4QOwm9xjTosHCn9F+Vi26Nq1x1OuK+XK9zbuAkSwma/C5eYHy4fPBTcSw82us5K5mUHmA==}
 
-  '@tidal-music/common@0.2.0':
-    resolution: {integrity: sha512-XBNzRiN6rRQL0gu5cIigMdSQy1U4zEx5nJ9caaIACNXSu+RGGkYpoxWp8CBJTHtkQ3oSF2SMugNEo71i8LPP3g==}
+  '@tidal-music/common@0.2.1':
+    resolution: {integrity: sha512-23o83gxyXsXYNIydOsupO4+6MkW1ZZfnLFyxphoSCYuS6jXWulbOhiKTz3w8mqZP5+vHeXj6ZQ92gtWmDXCTZg==}
 
   '@tidal-music/true-time@0.3.0':
     resolution: {integrity: sha512-nO9DfLKLu5sCI/v6Yp8DSseu8qis0RI1r6l7oIFCusOAedkIbQT/K+ELaaz7cxXR4cboopUZGW55v4RVwxHE/g==}
@@ -148,10 +148,10 @@ snapshots:
 
   '@tidal-music/auth@1.4.0':
     dependencies:
-      '@tidal-music/common': 0.2.0
+      '@tidal-music/common': 0.2.1
       '@tidal-music/true-time': 0.3.0
 
-  '@tidal-music/common@0.2.0': {}
+  '@tidal-music/common@0.2.1': {}
 
   '@tidal-music/true-time@0.3.0': {}
 
