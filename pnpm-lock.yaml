@@ -12,13 +12,13 @@ importers:
         specifier: 0.7.0
         version: 0.7.0
       '@tidal-music/auth':
-        specifier: 1.4.0
-        version: 1.4.0
+        specifier: 1.6.1
+        version: 1.6.1
       '@tidal-music/common':
         specifier: 0.2.0
         version: 0.2.0
       '@tidal-music/true-time':
-        specifier: ^0.3.0
+        specifier: 0.3.0
         version: 0.3.0
       commander:
         specifier: 14.0.3
@@ -45,14 +45,20 @@ packages:
   '@tidal-music/api@0.7.0':
     resolution: {integrity: sha512-WaogpHAlGhwPR/ScapgvyiXMwCIakUQPdR78LVus4vEcXr1m0oKyeuNu54Y+jMSFM26caIk2kPx75yKpiegSmA==}
 
-  '@tidal-music/auth@1.4.0':
-    resolution: {integrity: sha512-b/8n6aHYoMuzGbNTT4QOwm9xjTosHCn9F+Vi26Nq1x1OuK+XK9zbuAkSwma/C5eYHy4fPBTcSw82us5K5mUHmA==}
+  '@tidal-music/auth@1.6.1':
+    resolution: {integrity: sha512-Z0Yt42RbJ97BIve7EunfrXxUaUcgZtNj1nZeOXOdFfb1ZAoxLLzd+lIhBLXnEOyNS+8griqDeySu4MC6GcTO4w==}
 
   '@tidal-music/common@0.2.0':
     resolution: {integrity: sha512-XBNzRiN6rRQL0gu5cIigMdSQy1U4zEx5nJ9caaIACNXSu+RGGkYpoxWp8CBJTHtkQ3oSF2SMugNEo71i8LPP3g==}
 
+  '@tidal-music/common@0.2.1':
+    resolution: {integrity: sha512-23o83gxyXsXYNIydOsupO4+6MkW1ZZfnLFyxphoSCYuS6jXWulbOhiKTz3w8mqZP5+vHeXj6ZQ92gtWmDXCTZg==}
+
   '@tidal-music/true-time@0.3.0':
     resolution: {integrity: sha512-nO9DfLKLu5sCI/v6Yp8DSseu8qis0RI1r6l7oIFCusOAedkIbQT/K+ELaaz7cxXR4cboopUZGW55v4RVwxHE/g==}
+
+  '@tidal-music/true-time@0.3.1':
+    resolution: {integrity: sha512-Kmxbe5gmmnwvrkIYfOVWZc/+tUqsScRXhk6rIrwXd92tusnRfI3M2OLR2G6Su6PFWUus0T2nJb/6ev5eGX+2UQ==}
 
   '@types/node@25.2.2':
     resolution: {integrity: sha512-BkmoP5/FhRYek5izySdkOneRyXYN35I860MFAGupTdebyE66uZaR+bXLHq8k4DirE5DwQi3NuhvRU1jqTVwUrQ==}
@@ -146,14 +152,18 @@ snapshots:
     dependencies:
       openapi-fetch: 0.15.0
 
-  '@tidal-music/auth@1.4.0':
+  '@tidal-music/auth@1.6.1':
     dependencies:
-      '@tidal-music/common': 0.2.0
-      '@tidal-music/true-time': 0.3.0
+      '@tidal-music/common': 0.2.1
+      '@tidal-music/true-time': 0.3.1
 
   '@tidal-music/common@0.2.0': {}
 
+  '@tidal-music/common@0.2.1': {}
+
   '@tidal-music/true-time@0.3.0': {}
+
+  '@tidal-music/true-time@0.3.1': {}
 
   '@types/node@25.2.2':
     dependencies:
